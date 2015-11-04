@@ -1,6 +1,6 @@
 #Installing the Pyze iOS SDK
 
-We strongly recomend using CocoaPods when installing the Pyze SDK as it is the easiest and ensures you are using the latest stable version. 
+We strongly recommend using CocoaPods when installing the Pyze SDK as it is the easiest and ensures you are using the latest stable version. 
 
 Please refer to [[Pyze SDK Integration Basics|integration-basics]] page for instructions on how to use the SDK
 
@@ -11,6 +11,8 @@ Simply add the following line to your Podfile. Replace the version number with t
 `pod 'pyze-sdk-iOS', '1.6.0'`
 
 Run `pod update` to pull down the specified version into your project.
+
+Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]]
 
 ##I want to start using cocoapods
 
@@ -35,3 +37,11 @@ Congratulations, your project now has the Pyze SDK, and is available for you to 
 
 ##I want to install the Pyze SDK without cocoapods
 
+* Download the pyze.framework
+* Copy the downloaded directory into your project directory.
+* Drag and Drop the Pyze.framework into your project directory within Xcode. 
+ * Select the ‘Destination Copy items if needed’ and ‘create group’ options  
+* Add following frameworks to your target. If you are new to iOS please refer to the [[Apple documentation here|https://developer.apple.com/library/ios/recipes/xcode_help-project_editor/Articles/AddingaLibrarytoaTarget.html]].
+ * `[ CoreTelephone, SystemConfiguration]
+
+Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]]

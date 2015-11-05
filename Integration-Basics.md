@@ -1,4 +1,4 @@
-##First steps to integrate the Pyze SDK into your project:
+##Add code in your app to use the Pyze SDK:
 
 * Install the Pyze SDK into your Xcode project. [[Detailed Instructions|Installation-Instructions]].
 * Get the Pyze App key for your app from http://growth.pyze.com

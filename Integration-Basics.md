@@ -1,10 +1,10 @@
 ##First steps to integrate the Pyze SDK into your project:
 
-* Install the Pyze SDK into your Xcode project. [[Detailed Instructions|Installation-Instructions]]
-* Get the Pyze App key from http://growth.pyze.com
+* Install the Pyze SDK into your Xcode project. [[Detailed Instructions|Installation-Instructions]].
+* Get the Pyze App key for your app from http://growth.pyze.com
 * Open your AppDelegate.m in the project and import Pyze header file i.e., 
  *`#import <Pyze/Pyze.h>`
-*Add following lines to the AppDelegate.m file inside the @implementation block of your App delegate code file.
+*Add following lines in application:willFinishLaunchingWithOptions: method in the @implementation block of your App delegate code file. (usually AppDelegate.m)
 
 ```
 - (BOOL)application:(UIApplication*)application willFinishLaunchingWithOptions:(NSDictionary*)launchOptions {
@@ -18,7 +18,7 @@
 
 ##Optional Event Support
 
-If you would like to capture custom events, please refer to the `Pyze.framework/PyzeEvents.h` header file to locate an event class that fits your use-case.
+Pyze has made it easy for you to capture custom events.  Refer to the `Pyze.framework/PyzeEvents.h` header file to locate an event class that fits your use-case or use the custom event.
 
 For example, If you would like to post the Ad events, search for the `PyzeAd` class for methods you can consume related to post Ad events. To implement:
 

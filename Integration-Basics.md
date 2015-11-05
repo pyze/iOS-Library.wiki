@@ -1,3 +1,5 @@
+<img src="http://pyze.com/images/colorlogomark-whitetext.svg" height="80" alt="Pyze"/>
+
 ##Add code in your app to use the Pyze SDK:
 
 * Install the Pyze SDK into your Xcode project. [[Detailed Instructions|Installation-Instructions]].

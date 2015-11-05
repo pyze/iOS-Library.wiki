@@ -12,7 +12,7 @@ Simply add the following line to your Podfile. Replace the version number with t
 
 Run `pod update` to pull down the specified version into your project.
 
-Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]]
+Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]].
 
 ##I want to start using cocoapods
 
@@ -33,7 +33,7 @@ You can find detailed instructions for [[installing|https://guides.cocoapods.org
  
  **NOTE:** This sets up an Xcode workspace for your project. You must open your project in Xcode using the generated .xcworkspace rather than the .xcodeproj file.
 
-Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]]
+Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]].
 
 ##I want to install the Pyze SDK framework without using cocoapods
 
@@ -45,4 +45,4 @@ Congratulations, your project now has the Pyze SDK, and is available for you to 
  * `CoreTelephone`
  * `SystemConfiguration`
 
-Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]]
+Congratulations, your project now has the Pyze SDK, and is available for you to [[integrate|integration-basics]].

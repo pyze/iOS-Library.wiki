@@ -1,3 +1,5 @@
+<img src="http://pyze.com/images/colorlogomark-whitetext.svg" height="80" alt="Pyze"/>
+
 #Installing the Pyze iOS SDK
 
 We strongly recommend using CocoaPods when installing the Pyze SDK as it is the easiest and ensures you are using the latest stable version. 

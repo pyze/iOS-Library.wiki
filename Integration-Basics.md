@@ -7,6 +7,7 @@
 * Add following lines in application:willFinishLaunchingWithOptions: method in the @implementation block of your App delegate code file. (usually AppDelegate.m)
 
 ```
+// Objective C
 - (BOOL)application:(UIApplication*)application willFinishLaunchingWithOptions:(NSDictionary*)launchOptions {
    [[Pyze sharedPyze] initializeWithKey:@"<app key received from Pyze>"]; //see http://growth.pyze.com
    [[Pyze sharedPyze] logThrottling:PyzelogLevelMinimal];

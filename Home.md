@@ -1,6 +1,4 @@
 # iOS-Library SDK Installation and Integration
-
-## Wiki Instructions
  
 1. [Integrate the Pyze SDK into your project using Cocopods (preferred) or manually using the Pyze.Framework](https://github.com/pyze/iOS-Library/wiki/Installation-Instructions "Installation Instructions")
 

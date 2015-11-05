@@ -3,8 +3,8 @@
 * Install the Pyze SDK into your Xcode project. [[Detailed Instructions|Installation-Instructions]].
 * Get the Pyze App key for your app from http://growth.pyze.com
 * Open your AppDelegate.m in the project and import Pyze header file i.e., 
- *`#import <Pyze/Pyze.h>`
-*Add following lines in application:willFinishLaunchingWithOptions: method in the @implementation block of your App delegate code file. (usually AppDelegate.m)
+ * `#import <Pyze/Pyze.h>`
+* Add following lines in application:willFinishLaunchingWithOptions: method in the @implementation block of your App delegate code file. (usually AppDelegate.m)
 
 ```
 - (BOOL)application:(UIApplication*)application willFinishLaunchingWithOptions:(NSDictionary*)launchOptions {

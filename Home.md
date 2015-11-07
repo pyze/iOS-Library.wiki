@@ -4,4 +4,4 @@
  
 1. Click [[here | 1.-Install-Pyze-SDK]] to learn how to Install the Pyze SDK into your project using *Cocopods (preferred)* or manually using the Pyze Framework.
 
-2. Click [[here | 2.-Add-Initialization-code-in-your-app]] to add initialization code to your app and learn how to use Events.
+2. Click [[here | 2.-Add-Initialization-code-in-your-app]] to add initialization code to your app and learn how to use predefined and custom Events.

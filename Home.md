@@ -9,10 +9,10 @@
 
 2. Second, add initialization code to your app depending on the programming language you use: 
 
-    * [[Initialize your Objective-C app | 2.-Add-Initialization-code-in-your-Objective-C-app]]
+    * [[Initialize your Objective-C app | 2.-Add-Initialization-code-in-your-Objective-C-app]] or
     * [[Initialize your Swift app | 2.-Add-Initialization-code-in-your-Swift-app]]
 
 3. Optionally, add Events to your app depending on the programming language you use:
 
-    * [[Add events in your Objective-C app | 2.-Add-Initialization-code-in-your-Objective-C-app]]
+    * [[Add events in your Objective-C app | 2.-Add-Initialization-code-in-your-Objective-C-app]] or
     * [[Add events in your Swift app | 2.-Add-Initialization-code-in-your-Swift-app]]

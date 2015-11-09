@@ -2,15 +2,17 @@
 
 # iOS SDK Installation and Initialization
  
-1. First, install the Pyze SDK into your project using Cocopods or manually using the Pyze Framework.  We strongly recommend using CocoaPods when installing the Pyze SDK as it is the easiest and ensures you are using the latest stable version. 
+1. First, install the Pyze SDK into your project using Cocopods or manually using the Pyze Framework.  
+
+    Pyze recommends using CocoaPods when installing the Pyze SDK as it is the easiest and ensures you are using the latest stable version. 
 
     * [[Install the Pyze SDK using Cocopods | 1a.-Install-Pyze-SDK-using-Cocopods]] (recommended) or
     * [[Install the Pyze SDK using Pyze Framework | 1b.-Install-Pyze-SDK-using-Pyze-Framework]]
 
 2. Second, add initialization code to your app depending on the programming language you use: 
 
-    * [[Initialize your Objective-C app | 2.-Add-Initialization-code-in-your-Objective-C-app]] or
-    * [[Initialize your Swift app | 2.-Add-Initialization-code-in-your-Swift-app]]
+    * [[Initialize your Objective-C app | 2a.-Add-Initialization-code-in-your-Objective-C-app]] or
+    * [[Initialize your Swift app | 2b.-Add-Initialization-code-in-your-Swift-app]]
 
 3. Optionally, add Events to your app depending on the programming language you use:
 

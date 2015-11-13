@@ -10,7 +10,7 @@ For example, If you would like to post the Ad events, search for the `PyzeAd` cl
 
 * Import the pyze SDK at the top of your source file
  * `#import <Pyze/Pyze.h>`
-* Add the following code when your app requests for an ad
+* Add the following code when your app requests for an ad.
 
 ```
 -(void) yourMethod{

@@ -1,6 +1,6 @@
-<img src="http://pyze.com/images/pyze-horizontal-color-RGB.svg" height="70" alt="Pyze"/>
+<a href="http://pyze.com" target="_Pyze"><img src="http://pyze.com/images/pyze-horizontal-color-RGB.svg" height="70" alt="Pyze"/></a>
 
-##Optional Event Support using Objective-C
+###Optional Event Support using Objective-C
 
 Pyze has made it easy for you to capture custom events.  Refer to the `Pyze.framework/PyzeEvents.h` header file to locate an event class that fits your use-case or use the custom event.
 

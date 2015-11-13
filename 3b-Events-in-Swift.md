@@ -1,6 +1,6 @@
-<img src="http://pyze.com/images/pyze-horizontal-color-RGB.svg" height="70" alt="Pyze"/>
+<a href="http://pyze.com" target="_Pyze"><img src="http://pyze.com/images/pyze-horizontal-color-RGB.svg" height="70" alt="Pyze"/></a>
 
-##Optional Event Support using Swift
+###Optional Event Support using Swift
 
 ###Todo update for swift
 

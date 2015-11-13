@@ -1,4 +1,4 @@
-<img src="http://pyze.com/images/pyze-horizontal-color-RGB.svg" height="90" alt="Pyze"/>
+<a href="http://pyze.com" target="_Pyze"><img src="http://pyze.com/images/pyze-horizontal-color-RGB.svg" height="90" alt="Pyze"/></a>
 
 # iOS SDK Installation and Initialization
  

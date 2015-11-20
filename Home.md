@@ -18,3 +18,21 @@
 
     * [[Add events in your Objective-C app | 3a-Events-in-Objective-C]] or
     * [[Add events in your Swift app | 3b-Events-in-Swift]]
+
+4. **To enable push notifications**, follow the steps on growth.pyze.com
+
+    Pyze SDK can send push notifications to your apps. In order to achieve this, you need to provide the iOS push certificate to Pyze.
+
+   * Login to growth.pyze.com 
+   * Navigate to your app, if you have multiple apps setup
+   * Select App profile screen.
+   * Select Push notification option.
+   * Update push notification certificate, pass key[The password you generated while creating the       certificate], daily and weekly limit fields.
+   * Click Save and there you have it, push notification set up. Easy and fast.
+
+**Difference between App’s notification and Pyze notification:**
+
+	// TODO: Explain why we need this.
+
+	For developers reference, they can differentiate the push notification received whether the notification belongs to the app or from pyze service, get hold of userInfo of the push notification, and developer can differentiate using ‘pnty’ i.e., push notification type. If this ‘key’ contain ‘pyze’ then push service received notification from Pyze server or from the app.
+

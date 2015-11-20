@@ -32,7 +32,7 @@
 
 **Difference between App’s notification and Pyze notification:**
 
-	// TODO: Explain why we need this.
+	 TODO: Explain why we need this.
 
 	For developers reference, they can differentiate the push notification received whether the notification belongs to the app or from pyze service, get hold of userInfo of the push notification, and developer can differentiate using ‘pnty’ i.e., push notification type. If this ‘key’ contain ‘pyze’ then push service received notification from Pyze server or from the app.
 

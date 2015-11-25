@@ -7,7 +7,7 @@ In order to allow Pyze to send push notifications on your behalf to users of you
    * Update push notification certificate, pass key[The password you generated while creating the       certificate], daily and weekly limit fields.
    * Click Save
 
-You are done! Push notification set up. Easy and fast without writing any client side code.
+You are done! Push notification set up. Easy, fast and without writing any code in your app!
 
 **Difference between App’s notification and Pyze notification:**
 

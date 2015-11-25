@@ -1,11 +1,13 @@
-In order to allow Pyze to send push notifications to your apps on your behalf, provide the iOS push certificate to Pyze.
+In order to allow Pyze to send push notifications on your behalf to users of your app, please provide the iOS push certificate to Pyze.  Here are instructions to get the iOS push certificates from Apple.
 
-   * Login to <a href="http://growth.pyze.com/#/login" target="growth.pyze.com">growth.pyze.com</a>
+   * Login to **<a href="http://growth.pyze.com/#/login" target="growth.pyze.com">growth.pyze.com</a>**
    * Navigate to the app you want to provide keys for
-   * Select App profile screen.
-   * Select Push notification option.
+   * Select **App Profile** page either from the apps portfolio page or menu
+   * Select **Push Notifications**
    * Update push notification certificate, pass key[The password you generated while creating the       certificate], daily and weekly limit fields.
-   * Click Save and there you have it, push notification set up. Easy and fast.
+   * Click Save
+
+You are done! Push notification set up. Easy and fast without writing any client side code.
 
 **Difference between App’s notification and Pyze notification:**
 

@@ -19,7 +19,7 @@
     * [[Add events in your Objective-C app | 3a-Events-in-Objective-C]] or
     * [[Add events in your Swift app | 3b-Events-in-Swift]]
 
-4. **To enable push notifications** follow following steps
+4. **Optionally, to enable push notifications** follow following steps
 
     * [[Enable Push Notifications on growth.pyze.com | Enable Push Notifications]]
     * [[Turn on Remote Notifications in Xcode | Turn on Remote Notifications]]

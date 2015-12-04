@@ -4,7 +4,7 @@ You can either turn Remote Notifications on either from the **Xcode UI** or by *
 
 ####Using Xcode UI
 
-* In your Xcode Project open **Project Navigator** Command-1 to select the Project Navigator view and click on your project icon.
+* In your Xcode Project open **Project Navigator** (⌘-1) to select the Project Navigator view and click on your project icon.
 
 * Select your **target** and then select the **Capabilities** tab
 

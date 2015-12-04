@@ -22,4 +22,4 @@
 4. **To enable push notifications** follow following steps
 
     * [[Enable Push Notifications on growth.pyze.com | Enable Push Notifications]]
-    * No code changes are needed in your iOS app other than including and initializing the SDK as outlined above
+    * [[Turn on Remote Notifications in Xcode | Turn on Remote Notifications]]

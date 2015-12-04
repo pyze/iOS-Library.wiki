@@ -1,6 +1,6 @@
 ###Turn on Remote Notifications
 
-You can either turn Remote Notifications on either from the Xcode UI or directly by modifying the info.plist file depending on you preference.
+You can either turn Remote Notifications on either from the **Xcode UI** or by **editing the info.plist file** depending on you preference.
 
 ####Using Xcode UI
 

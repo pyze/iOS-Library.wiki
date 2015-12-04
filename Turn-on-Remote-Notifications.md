@@ -10,5 +10,5 @@ You can either turn Remote Notifications on either from the **Xcode UI** or by *
 
 * Open **Background Modes**, turn on slider to enable **Background Modes** then turn on Remote Notifications by clicking on the corresponding check mark.
 
-####Modifying info.plist directly
+####Editing info.plist directly
 @Ram

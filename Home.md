@@ -14,10 +14,10 @@
 
 3. **Optionally, add Events** to your app depending on the programming language you use:
 
-    * [[Add events in your Objective-C app | 3a-Events-in-Objective-C]] or
-    * [[Add events in your Swift app | 3b-Events-in-Swift]]
+    * [[Add events in your Objective-C app | 3a.-Events-in-Objective-C]] or
+    * [[Add events in your Swift app | 3b.-Events-in-Swift]]
 
 4. **Optionally, to enable push notifications** follow following steps
 
-    * [[Enable Push Notifications on growth.pyze.com | 4a-Enable-Push-Notifications]] and
-    * [[Turn on Remote Notifications in Xcode | 4b-Turn-on-Remote-Notifications]]
+    * [[Enable Push Notifications on growth.pyze.com | 4a.-Enable-Push-Notifications]] and
+    * [[Turn on Remote Notifications in Xcode | 4b.-Turn-on-Remote-Notifications]]

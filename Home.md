@@ -22,4 +22,5 @@
 4. **Optionally, to enable push notifications** follow following steps
 
     * [[Enable Push Notifications on growth.pyze.com | 4a.-Enable-Push-Notifications]] **and**
-    * [[Turn on Remote Notifications in Xcode | 4b.-Turn-on-Remote-Notifications]]
+    * [[Turn on Remote Notifications in Xcode | 4b.-Turn-on-Remote-Notifications]] **and**
+    * [[Register for Remote Notifications in Xcode | 4c.-Register-for-Remote-Notifications]]

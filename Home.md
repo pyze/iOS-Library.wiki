@@ -4,20 +4,20 @@
  
 1. **First, include the Pyze SDK** into your project using <a target="_cc" href="https://cocoapods.org">CocoaPods</a> (recommended) or manually using the Pyze Framework.  
  
-    * [[Install the Pyze SDK using Cocoapods | 1a.-Install-Pyze-SDK-using-Cocoapods]] (recommended) or
+    * [[Install the Pyze SDK using Cocoapods | 1a.-Install-Pyze-SDK-using-Cocoapods]] (recommended) **or**
     * [[Install the Pyze SDK using Pyze Framework | 1b.-Install-Pyze-SDK-using-Pyze-Framework]]
 
 2. **Second, add initialization code** to your app depending on the programming language you use: 
 
-    * [[Initialize your Objective-C app | 2a.-Add-Initialization-code-in-your-Objective-C-app]] or
+    * [[Initialize your Objective-C app | 2a.-Add-Initialization-code-in-your-Objective-C-app]] **or**
     * [[Initialize your Swift app | 2b.-Add-Initialization-code-in-your-Swift-app]]
 
 3. **Optionally, add Events** to your app depending on the programming language you use:
 
-    * [[Add events in your Objective-C app | 3a.-Events-in-Objective-C]] or
+    * [[Add events in your Objective-C app | 3a.-Events-in-Objective-C]] **or**
     * [[Add events in your Swift app | 3b.-Events-in-Swift]]
 
 4. **Optionally, to enable push notifications** follow following steps
 
-    * [[Enable Push Notifications on growth.pyze.com | 4a.-Enable-Push-Notifications]] and
+    * [[Enable Push Notifications on growth.pyze.com | 4a.-Enable-Push-Notifications]] **and**
     * [[Turn on Remote Notifications in Xcode | 4b.-Turn-on-Remote-Notifications]]

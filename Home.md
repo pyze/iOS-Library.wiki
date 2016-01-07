@@ -25,6 +25,6 @@
     * [[Turn on Remote Notifications in Xcode | 4b.-Turn-on-Remote-Notifications]] **and**
     * [[Register for Remote Notifications in your code | 4c.-Register-for-Remote-Notifications]]
 
-5. Troubleshooting Guide for iOS
+5. **iOS Troubleshooting Guide**
 
     * [[iOS Troubleshooting SDK | iOS-Troubleshooting-Guide]]

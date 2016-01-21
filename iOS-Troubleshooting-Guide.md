@@ -46,4 +46,9 @@
     Resolution:  Add ObjC flag
 <br><img src="http://pyze.com/images/apple.svg" height="26" /> <a href="http://pyze.com/iOS.html">iOS Developer Center</a>
 
+6. Following error will be shown upon compiling your project if you are using Cocoapods and opened .xcodeproj instead of .xcworkspace.
+
+        *** ld: library not found for -lPods-Project_Name-ObjC
+        clang: error: linker command failed with exit code 1 (use -v to see invocation)
+
 <p>If above does not solve your problem, please open a ticket and we will help you.  Contact us at sup<span class="nosuchclass"/>port<span class="nosuchclass"><img width="1px" src="//pyze.com/images/backgroundpixels.png">@<img width="1px" src="//pyze.com/images/backgroundpixels.png"></span>pyze<img width="1px" src="//pyze.com/images/backgroundpixels.png">.<img width="1px" src="//pyze.com/images/backgroundpixels.png">com</p>

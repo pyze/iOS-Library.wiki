@@ -51,4 +51,8 @@
         *** ld: library not found for -lPods-Project_Name-ObjC
         clang: error: linker command failed with exit code 1 (use -v to see invocation)
 
+7. If you encounter following error while using Cocoapods, please ensure that your deployment target is set to 7.0.
+
+        Specs satisfying the `pyze-sdk-iOS` dependency were found, but they required a higher minimum deployment  target.
+
 <p>If above does not solve your problem, please open a ticket and we will help you.  Contact us at sup<span class="nosuchclass"/>port<span class="nosuchclass"><img width="1px" src="//pyze.com/images/backgroundpixels.png">@<img width="1px" src="//pyze.com/images/backgroundpixels.png"></span>pyze<img width="1px" src="//pyze.com/images/backgroundpixels.png">.<img width="1px" src="//pyze.com/images/backgroundpixels.png">com</p>

@@ -55,10 +55,9 @@
 
         Specs satisfying the `pyze-sdk-iOS` dependency were found, but they required a higher minimum deployment  target.
 
-8. If you get a build spec validation error in cocoapods while installing or updating Pyze SDK:
+8. If you get a build spec validation error in cocoapods while installing or updating Pyze SDK as show below, please either change the target in your app to iOS 8 (from iOS 7), or use the framework version of Pyze from GitHub. See [here for installing Pyze using Framework](https://pyze.com/iOS-Install-Framework.html)
 
-     - ERROR | [iOS] dynamic: Dynamic frameworks and libraries are not supported on iOS 8.0 and onwards 
+    ERROR | [iOS] dynamic: Dynamic frameworks and libraries are not supported on iOS 8.0 and onwards 
 
-Please either change the target in your app to iOS 8 (from iOS 7) or use the framework version of Pyze from GitHub. See [here](https://pyze.com/iOS-Install-Framework.html)
 
 <p>If above does not solve your problem, please open a ticket and we will help you.  Contact us at sup<span class="nosuchclass"/>port<span class="nosuchclass"><img width="1px" src="//pyze.com/images/backgroundpixels.png">@<img width="1px" src="//pyze.com/images/backgroundpixels.png"></span>pyze<img width="1px" src="//pyze.com/images/backgroundpixels.png">.<img width="1px" src="//pyze.com/images/backgroundpixels.png">com</p>

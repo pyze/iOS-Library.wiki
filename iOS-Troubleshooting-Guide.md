@@ -59,5 +59,13 @@
 
     ERROR | [iOS] dynamic: Dynamic frameworks and libraries are not supported on iOS 8.0 and onwards 
 
+9. If you get 'Image not found' error while running as shown below, ensure that '@executable_path/Frameworks' is added to 'Runpath Search Paths' under 'Linking' section of your project build settings. This usually happens if you created Xcode project version 5.x or 6.x.
+   
+    dyld: Library not loaded: @rpath/Pyze.framework/Pyze
+    Referenced from: <path_to_your_app>
+    Reason: image not found
+
+More info provided in this <a target="_new" href="http://stackoverflow.com/questions/27174371/ios-8-dynamic-framework-library-not-loaded">link</a> 
+
 
 <p>If above does not solve your problem, please open a ticket and we will help you.  Contact us at sup<span class="nosuchclass"/>port<span class="nosuchclass"><img width="1px" src="//pyze.com/images/backgroundpixels.png">@<img width="1px" src="//pyze.com/images/backgroundpixels.png"></span>pyze<img width="1px" src="//pyze.com/images/backgroundpixels.png">.<img width="1px" src="//pyze.com/images/backgroundpixels.png">com</p>

@@ -68,10 +68,10 @@
 More info provided in this <a target="_new" href="http://stackoverflow.com/questions/27174371/ios-8-dynamic-framework-library-not-loaded">link</a> 
 
 10. Before submitting your app to the AppStore (especially through Application Loader.app) we need to get rid of the simulator binaries, to achieve this please follow the below steps.
-    a. Go to your project target.
-    b. Navigate to Build phase.
-    c. Click + to add ‘New Run script’ 
-    d. Copy and paste the below script. 
+        a. Go to your project target.
+        b. Navigate to Build phase.
+        c. Click + to add ‘New Run script’ 
+        d. Copy and paste the below script. 
 
         #**************************************************************************************
         echo "Target architectures: $ARCHS"
@@ -105,15 +105,14 @@ More info provided in this <a target="_new" href="http://stackoverflow.com/quest
         rm $FRAMEWORK_EXECUTABLE_PATH
         mv $FRAMEWORK_TMP_PATH $FRAMEWORK_EXECUTABLE_PATH
         fi
-       ;;
-       esac
+        ;;
+        esac
 
-echo "Completed for executable $FRAMEWORK_EXECUTABLE_PATH"
-echo $(lipo -info $FRAMEWORK_EXECUTABLE_PATH)
+        echo "Completed for executable $FRAMEWORK_EXECUTABLE_PATH"
+        echo $(lipo -info $FRAMEWORK_EXECUTABLE_PATH)
 
-done
-
-#**************************************************************************************
+        done
+        #**************************************************************************************
 
 
 

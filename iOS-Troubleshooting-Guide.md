@@ -67,7 +67,9 @@
 
 More info provided in this <a target="_new" href="http://stackoverflow.com/questions/27174371/ios-8-dynamic-framework-library-not-loaded">link</a> 
 
-10. Before submitting your app to the AppStore (especially through Application Loader.app) we need to get rid of the simulator binaries, to achieve this please follow the below steps.
+10. If you encounter errors like "fatal error: lipo: can't open input file:" then go to Xcode project target settings and change "Build Active Architecture only" to YES.
+
+11. Before submitting your app to the AppStore (especially through Application Loader.app) we need to get rid of the simulator binaries, to achieve this please follow the below steps.
 
  * Go to your project target.
  * Navigate to Build phase.
